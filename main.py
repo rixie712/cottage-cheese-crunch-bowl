@@ -1,0 +1,20 @@
+import os
+
+# One bowl, five minutes, no cooking: cool curds, juicy tomato,
+# a spoon of salsa for heat, and crushed crackers on top so
+# every bite ends with a crunch.
+LINE = (
+    "Mix 1 cup cottage cheese, 1/2 diced tomato, and 1 tbsp salsa; "
+    "top with crushed crackers for cool curds and sharp crunch."
+)
+
+# Keep the recipe a single plain-text line, exactly as briefed.
+LINE = " ".join(LINE.split())
+
+# The brief caps the line at 180 characters.
+assert LINE, "entry must not be empty"
+assert len(LINE) <= 180, len(LINE)
+
+os.makedirs("/output", exist_ok=True)
+with open("/output/entry.txt", "w", encoding="utf-8") as f:
+    f.write(LINE.rstrip() + "\n")
