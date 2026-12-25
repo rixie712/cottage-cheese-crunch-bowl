@@ -13,7 +13,10 @@ LINE = " ".join(LINE.split())
 
 # The brief caps the line at 180 characters.
 assert LINE, "entry must not be empty"
+assert "\n" not in LINE, "one line only"
 assert len(LINE) <= 180, len(LINE)
+
+assert LINE.endswith("."), "recipe ends with a full stop"
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
