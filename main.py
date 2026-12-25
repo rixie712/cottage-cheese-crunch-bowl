@@ -4,8 +4,9 @@ import os
 # a spoon of salsa for heat, and crushed crackers on top so
 # every bite ends with a crunch.
 LINE = (
-    "Mix 1 cup cottage cheese, 1/2 diced tomato, and 1 tbsp salsa; "
-    "top with crushed crackers for cool curds and sharp crunch."
+    "In 5 minutes: stir 1 cup cottage cheese (~24g protein) with "
+    "1/2 diced tomato and 1 tbsp salsa; top with a handful of "
+    "crushed crackers so every bite crunches."
 )
 
 # Keep the recipe a single plain-text line, exactly as briefed.
